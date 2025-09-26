@@ -1,6 +1,7 @@
 # Fashion-MNIST Derin Öğrenme Projesi
 
 Bu proje Fashion-MNIST veri seti kullanılarak CNN tabanlı görüntü sınıflandırma modeli geliştirilmesini kapsamaktadır.
+KAGGLE LİNKİ = https://www.kaggle.com/datasets/esmanurgven/fashion-mnist-esmanur-v1
 
 ## 🎯 Proje Hedefi
 Fashion-MNIST veri setindeki giyim eşyalarını 10 farklı kategoriye sınıflandıran yüksek performanslı bir CNN modeli geliştirmek.
