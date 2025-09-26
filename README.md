@@ -282,10 +282,9 @@ predictions = model.predict(new_images)
 Bu proje MIT lisansı altında lisanslanmıştır. Detaylar için `LICENSE` dosyasına bakınız.
 
 ## 📞 İletişim
-- **Proje Sahibi**: [İsminiz]
-- **Email**: [email@example.com]
-- **LinkedIn**: [LinkedIn Profiliniz]
-- **GitHub**: [GitHub Profiliniz]
+- **Proje Sahibi**: [Esma Nur Güvenç]
+- **Email**: [esmanurguvenc343@gmail.com]
+- **GitHub**: [esmanur04]
 
 ## 🙏 Teşekkürler
 - Fashion-MNIST veri setini oluşturan Zalando Research ekibine
