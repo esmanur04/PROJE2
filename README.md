@@ -284,7 +284,7 @@ Bu proje MIT lisansı altında lisanslanmıştır. Detaylar için `LICENSE` dosy
 ## 📞 İletişim
 - **Proje Sahibi**: [Esma Nur Güvenç]
 - **Email**: [esmanurguvenc343@gmail.com]
-- **GitHub**: [esmanur04]
+- **GitHub**: [https://github.com/esmanur04]
 
 ## 🙏 Teşekkürler
 - Fashion-MNIST veri setini oluşturan Zalando Research ekibine
