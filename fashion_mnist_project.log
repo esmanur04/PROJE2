@@ -1,0 +1,661 @@
+2025-09-25 09:44:37,908 - INFO - Keras Tuner baþarýyla import edildi
+2025-09-25 09:44:37,935 - INFO - ============================================================
+2025-09-25 09:44:37,935 - INFO - Fashion-MNIST Derin Öðrenme Projesi Baþlatýlýyor...
+2025-09-25 09:44:37,935 - INFO - ============================================================
+2025-09-25 09:44:37,935 - INFO - Proje dizinleri oluþturuluyor...
+2025-09-25 09:44:37,980 - INFO - Toplam 12 dizin oluþturuldu/kontrol edildi.
+2025-09-25 09:44:37,980 - INFO - 1. Veri yükleme ve ön iþleme aþamasý...
+2025-09-25 09:44:37,980 - INFO - Fashion-MNIST veri seti yükleniyor...
+2025-09-25 09:44:44,287 - INFO - Eðitim verisi þekli: (60000, 28, 28)
+2025-09-25 09:44:44,287 - INFO - Eðitim etiketleri þekli: (60000,)
+2025-09-25 09:44:44,287 - INFO - Test verisi þekli: (10000, 28, 28)
+2025-09-25 09:44:44,287 - INFO - Test etiketleri þekli: (10000,)
+2025-09-25 09:44:44,287 - INFO - Veri tipi: uint8, Etiket tipi: uint8
+2025-09-25 09:44:44,308 - INFO - Piksel deðer aralýðý: [0, 255]
+2025-09-25 09:44:44,308 - INFO - Veri seti yüklendi: Train shape: (60000, 28, 28), Test shape: (10000, 28, 28)
+2025-09-25 09:44:44,308 - INFO - Veri ön iþleme baþlatýlýyor...
+2025-09-25 09:44:44,428 - INFO - Veri tipi float32'ye çevrildi. Shape: (60000, 28, 28)
+2025-09-25 09:44:44,428 - INFO - Boyut geniþletildi. Yeni shape: (60000, 28, 28, 1)
+2025-09-25 09:44:44,582 - INFO - Min-Max normalizasyonu uygulandý (0-1 aralýðý)
+2025-09-25 09:44:44,595 - INFO - One-hot encoding uygulandý. Sýnýf sayýsý: 10
+2025-09-25 09:44:44,595 - INFO - Etiket shape: (60000, 10)
+2025-09-25 09:44:44,595 - INFO - Ýþlenmiþ veri istatistikleri:
+2025-09-25 09:44:44,707 - INFO -   Train - Min: 0.0000, Max: 1.0000, Mean: 0.2860
+2025-09-25 09:44:44,710 - INFO -   Test  - Min: 0.0000, Max: 1.0000, Mean: 0.2868
+2025-09-25 09:44:44,710 - INFO - Data augmentation pipeline oluþturuluyor...
+2025-09-25 09:44:44,735 - ERROR - Proje çalýþtýrýlýrken hata oluþtu: 'NumpyArrayIterator' object has no attribute 'samples'
+2025-09-25 09:44:44,735 - ERROR - Detaylý hata bilgisi için log dosyasýný kontrol edin.
+2025-09-25 09:47:50,594 - INFO - Keras Tuner baþarýyla import edildi
+2025-09-25 09:47:50,640 - INFO - ============================================================
+2025-09-25 09:47:50,640 - INFO - Fashion-MNIST Derin Öðrenme Projesi Baþlatýlýyor...
+2025-09-25 09:47:50,641 - INFO - ============================================================
+2025-09-25 09:47:50,641 - INFO - Proje dizinleri oluþturuluyor...
+2025-09-25 09:47:50,656 - INFO - Toplam 12 dizin oluþturuldu/kontrol edildi.
+2025-09-25 09:47:50,656 - INFO - 1. Veri yükleme ve ön iþleme aþamasý...
+2025-09-25 09:47:50,656 - INFO - Fashion-MNIST veri seti yükleniyor...
+2025-09-25 09:47:50,898 - INFO - Eðitim verisi þekli: (60000, 28, 28)
+2025-09-25 09:47:50,914 - INFO - Eðitim etiketleri þekli: (60000,)
+2025-09-25 09:47:50,914 - INFO - Test verisi þekli: (10000, 28, 28)
+2025-09-25 09:47:50,914 - INFO - Test etiketleri þekli: (10000,)
+2025-09-25 09:47:50,914 - INFO - Veri tipi: uint8, Etiket tipi: uint8
+2025-09-25 09:47:50,914 - INFO - Piksel deðer aralýðý: [0, 255]
+2025-09-25 09:47:50,914 - INFO - Veri seti yüklendi: Train shape: (60000, 28, 28), Test shape: (10000, 28, 28)
+2025-09-25 09:47:50,914 - INFO - Veri ön iþleme baþlatýlýyor...
+2025-09-25 09:47:50,986 - INFO - Veri tipi float32'ye çevrildi. Shape: (60000, 28, 28)
+2025-09-25 09:47:50,986 - INFO - Boyut geniþletildi. Yeni shape: (60000, 28, 28, 1)
+2025-09-25 09:47:51,077 - INFO - Min-Max normalizasyonu uygulandý (0-1 aralýðý)
+2025-09-25 09:47:51,081 - INFO - One-hot encoding uygulandý. Sýnýf sayýsý: 10
+2025-09-25 09:47:51,081 - INFO - Etiket shape: (60000, 10)
+2025-09-25 09:47:51,081 - INFO - Ýþlenmiþ veri istatistikleri:
+2025-09-25 09:47:51,136 - INFO -   Train - Min: 0.0000, Max: 1.0000, Mean: 0.2860
+2025-09-25 09:47:51,141 - INFO -   Test  - Min: 0.0000, Max: 1.0000, Mean: 0.2868
+2025-09-25 09:47:51,141 - INFO - Data augmentation pipeline oluþturuluyor...
+2025-09-25 09:47:51,158 - ERROR - Proje çalýþtýrýlýrken hata oluþtu: 'NumpyArrayIterator' object has no attribute 'samples'
+2025-09-25 09:47:51,159 - ERROR - Detaylý hata bilgisi için log dosyasýný kontrol edin.
+2025-09-25 09:52:50,072 - INFO - Keras Tuner baþarýyla import edildi
+2025-09-25 09:52:50,109 - INFO - ============================================================
+2025-09-25 09:52:50,110 - INFO - Fashion-MNIST Derin Öðrenme Projesi Baþlatýlýyor...
+2025-09-25 09:52:50,110 - INFO - ============================================================
+2025-09-25 09:52:50,110 - INFO - Proje dizinleri oluþturuluyor...
+2025-09-25 09:52:50,111 - INFO - [OK]  data/raw/
+2025-09-25 09:52:50,111 - INFO - [OK]  data/processed/
+2025-09-25 09:52:50,112 - INFO - [OK]  models/
+2025-09-25 09:52:50,114 - INFO - [OK]  models/checkpoints/
+2025-09-25 09:52:50,114 - INFO - [OK]  results/
+2025-09-25 09:52:50,114 - INFO - [OK]  results/figures/
+2025-09-25 09:52:50,116 - INFO - [OK]  results/figures/gradcam/
+2025-09-25 09:52:50,116 - INFO - [OK]  results/figures/gradcam/correct/
+2025-09-25 09:52:50,119 - INFO - [OK]  results/figures/gradcam/incorrect/
+2025-09-25 09:52:50,119 - INFO - [OK]  results/reports/
+2025-09-25 09:52:50,120 - INFO - [OK]  results/predictions/
+2025-09-25 09:52:50,120 - INFO - [OK]  logs/
+2025-09-25 09:52:50,120 - INFO - Toplam 12 dizin oluþturuldu/kontrol edildi.
+2025-09-25 09:52:50,121 - INFO - 1. Veri yükleme ve ön iþleme aþamasý...
+2025-09-25 09:52:50,122 - INFO - Fashion-MNIST veri seti yükleniyor...
+2025-09-25 09:52:50,381 - INFO - Eðitim verisi þekli: (60000, 28, 28)
+2025-09-25 09:52:50,381 - INFO - Eðitim etiketleri þekli: (60000,)
+2025-09-25 09:52:50,381 - INFO - Test verisi þekli: (10000, 28, 28)
+2025-09-25 09:52:50,381 - INFO - Test etiketleri þekli: (10000,)
+2025-09-25 09:52:50,381 - INFO - Veri tipi: uint8, Etiket tipi: uint8
+2025-09-25 09:52:50,395 - INFO - Piksel deðer aralýðý: [0, 255]
+2025-09-25 09:52:50,395 - INFO - Veri seti yüklendi: Train shape: (60000, 28, 28), Test shape: (10000, 28, 28)
+2025-09-25 09:52:50,395 - INFO - Veri ön iþleme baþlatýlýyor...
+2025-09-25 09:52:50,485 - INFO - Veri tipi float32'ye çevrildi. Shape: (60000, 28, 28)
+2025-09-25 09:52:50,485 - INFO - Boyut geniþletildi. Yeni shape: (60000, 28, 28, 1)
+2025-09-25 09:52:50,590 - INFO - Min-Max normalizasyonu uygulandý (0-1 aralýðý)
+2025-09-25 09:52:50,590 - INFO - One-hot encoding uygulandý. Sýnýf sayýsý: 10
+2025-09-25 09:52:50,590 - INFO - Etiket shape: (60000, 10)
+2025-09-25 09:52:50,590 - INFO - Ýþlenmiþ veri istatistikleri:
+2025-09-25 09:52:50,640 - INFO -   Train - Min: 0.0000, Max: 1.0000, Mean: 0.2860
+2025-09-25 09:52:50,656 - INFO -   Test  - Min: 0.0000, Max: 1.0000, Mean: 0.2868
+2025-09-25 09:52:50,656 - INFO - Data augmentation pipeline oluþturuluyor...
+2025-09-25 09:52:50,675 - ERROR - Proje çalýþtýrýlýrken hata oluþtu: 'NumpyArrayIterator' object has no attribute 'samples'
+2025-09-25 09:52:50,676 - ERROR - Detaylý hata bilgisi için log dosyasýný kontrol edin.
+2025-09-25 10:03:22,326 - INFO - Keras Tuner baþarýyla import edildi
+2025-09-25 10:03:22,346 - INFO - ============================================================
+2025-09-25 10:03:22,346 - INFO - Fashion-MNIST Derin Öðrenme Projesi Baþlatýlýyor...
+2025-09-25 10:03:22,348 - INFO - ============================================================
+2025-09-25 10:03:22,348 - INFO - Proje dizinleri oluþturuluyor...
+2025-09-25 10:03:22,348 - INFO - [OK]  data/raw/
+2025-09-25 10:03:22,349 - INFO - [OK]  data/processed/
+2025-09-25 10:03:22,349 - INFO - [OK]  models/
+2025-09-25 10:03:22,349 - INFO - [OK]  models/checkpoints/
+2025-09-25 10:03:22,349 - INFO - [OK]  results/
+2025-09-25 10:03:22,349 - INFO - [OK]  results/figures/
+2025-09-25 10:03:22,349 - INFO - [OK]  results/figures/gradcam/
+2025-09-25 10:03:22,349 - INFO - [OK]  results/figures/gradcam/correct/
+2025-09-25 10:03:22,349 - INFO - [OK]  results/figures/gradcam/incorrect/
+2025-09-25 10:03:22,349 - INFO - [OK]  results/reports/
+2025-09-25 10:03:22,349 - INFO - [OK]  results/predictions/
+2025-09-25 10:03:22,354 - INFO - [OK]  logs/
+2025-09-25 10:03:22,354 - INFO - Toplam 12 dizin oluþturuldu/kontrol edildi.
+2025-09-25 10:03:22,354 - INFO - 1. Veri yükleme ve ön iþleme aþamasý...
+2025-09-25 10:03:22,354 - INFO - Fashion-MNIST veri seti yükleniyor...
+2025-09-25 10:03:22,604 - INFO - Eðitim verisi þekli: (60000, 28, 28)
+2025-09-25 10:03:22,604 - INFO - Eðitim etiketleri þekli: (60000,)
+2025-09-25 10:03:22,604 - INFO - Test verisi þekli: (10000, 28, 28)
+2025-09-25 10:03:22,604 - INFO - Test etiketleri þekli: (10000,)
+2025-09-25 10:03:22,604 - INFO - Veri tipi: uint8, Etiket tipi: uint8
+2025-09-25 10:03:22,604 - INFO - Piksel deðer aralýðý: [0, 255]
+2025-09-25 10:03:22,620 - INFO - Veri seti yüklendi: Train shape: (60000, 28, 28), Test shape: (10000, 28, 28)
+2025-09-25 10:03:22,620 - INFO - Veri ön iþleme baþlatýlýyor...
+2025-09-25 10:03:22,710 - INFO - Veri tipi float32'ye çevrildi. Shape: (60000, 28, 28)
+2025-09-25 10:03:22,710 - INFO - Boyut geniþletildi. Yeni shape: (60000, 28, 28, 1)
+2025-09-25 10:03:22,810 - INFO - Min-Max normalizasyonu uygulandý (0-1 aralýðý)
+2025-09-25 10:03:22,825 - INFO - One-hot encoding uygulandý. Sýnýf sayýsý: 10
+2025-09-25 10:03:22,825 - INFO - Etiket shape: (60000, 10)
+2025-09-25 10:03:22,825 - INFO - Ýþlenmiþ veri istatistikleri:
+2025-09-25 10:03:22,876 - INFO -   Train - Min: 0.0000, Max: 1.0000, Mean: 0.2860
+2025-09-25 10:03:22,897 - INFO -   Test  - Min: 0.0000, Max: 1.0000, Mean: 0.2868
+2025-09-25 10:03:22,897 - INFO - Data augmentation pipeline oluþturuluyor...
+2025-09-25 10:03:22,898 - ERROR - Proje çalýþtýrýlýrken hata oluþtu: 'NumpyArrayIterator' object has no attribute 'samples'
+2025-09-25 10:03:22,898 - ERROR - Detaylý hata bilgisi için log dosyasýný kontrol edin.
+2025-09-25 10:07:47,029 - INFO - Keras Tuner baþarýyla import edildi
+2025-09-25 10:07:47,046 - INFO - ============================================================
+2025-09-25 10:07:47,046 - INFO - Fashion-MNIST Derin Öðrenme Projesi Baþlatýlýyor...
+2025-09-25 10:07:47,046 - INFO - ============================================================
+2025-09-25 10:07:47,046 - INFO - Proje dizinleri oluþturuluyor...
+2025-09-25 10:07:47,046 - INFO - [OK]  data/raw/
+2025-09-25 10:07:47,050 - INFO - [OK]  data/processed/
+2025-09-25 10:07:47,051 - INFO - [OK]  models/
+2025-09-25 10:07:47,051 - INFO - [OK]  models/checkpoints/
+2025-09-25 10:07:47,052 - INFO - [OK]  results/
+2025-09-25 10:07:47,052 - INFO - [OK]  results/figures/
+2025-09-25 10:07:47,052 - INFO - [OK]  results/figures/gradcam/
+2025-09-25 10:07:47,053 - INFO - [OK]  results/figures/gradcam/correct/
+2025-09-25 10:07:47,053 - INFO - [OK]  results/figures/gradcam/incorrect/
+2025-09-25 10:07:47,054 - INFO - [OK]  results/reports/
+2025-09-25 10:07:47,054 - INFO - [OK]  results/predictions/
+2025-09-25 10:07:47,054 - INFO - [OK]  logs/
+2025-09-25 10:07:47,054 - INFO - Toplam 12 dizin oluþturuldu/kontrol edildi.
+2025-09-25 10:07:47,054 - INFO - 1. Veri yükleme ve ön iþleme aþamasý...
+2025-09-25 10:07:47,054 - INFO - Fashion-MNIST veri seti yükleniyor...
+2025-09-25 10:07:47,294 - INFO - Eðitim verisi þekli: (60000, 28, 28)
+2025-09-25 10:07:47,294 - INFO - Eðitim etiketleri þekli: (60000,)
+2025-09-25 10:07:47,294 - INFO - Test verisi þekli: (10000, 28, 28)
+2025-09-25 10:07:47,294 - INFO - Test etiketleri þekli: (10000,)
+2025-09-25 10:07:47,294 - INFO - Veri tipi: uint8, Etiket tipi: uint8
+2025-09-25 10:07:47,310 - INFO - Piksel deðer aralýðý: [0, 255]
+2025-09-25 10:07:47,310 - INFO - Veri seti yüklendi: Train shape: (60000, 28, 28), Test shape: (10000, 28, 28)
+2025-09-25 10:07:47,310 - INFO - Veri ön iþleme baþlatýlýyor...
+2025-09-25 10:07:47,430 - INFO - Veri tipi float32'ye çevrildi. Shape: (60000, 28, 28)
+2025-09-25 10:07:47,430 - INFO - Boyut geniþletildi. Yeni shape: (60000, 28, 28, 1)
+2025-09-25 10:07:47,538 - INFO - Min-Max normalizasyonu uygulandý (0-1 aralýðý)
+2025-09-25 10:07:47,542 - INFO - One-hot encoding uygulandý. Sýnýf sayýsý: 10
+2025-09-25 10:07:47,543 - INFO - Etiket shape: (60000, 10)
+2025-09-25 10:07:47,543 - INFO - Ýþlenmiþ veri istatistikleri:
+2025-09-25 10:07:47,637 - INFO -   Train - Min: 0.0000, Max: 1.0000, Mean: 0.2860
+2025-09-25 10:07:47,650 - INFO -   Test  - Min: 0.0000, Max: 1.0000, Mean: 0.2868
+2025-09-25 10:07:47,650 - INFO - Data augmentation pipeline oluþturuluyor...
+2025-09-25 10:07:47,650 - ERROR - Proje çalýþtýrýlýrken hata oluþtu: 'NumpyArrayIterator' object has no attribute 'samples'
+2025-09-25 10:07:47,650 - ERROR - Detaylý hata bilgisi için log dosyasýný kontrol edin.
+2025-09-25 10:12:44,132 - INFO - Keras Tuner baþarýyla import edildi
+2025-09-25 10:12:44,149 - INFO - ============================================================
+2025-09-25 10:12:44,149 - INFO - Fashion-MNIST Derin Öðrenme Projesi Baþlatýlýyor...
+2025-09-25 10:12:44,149 - INFO - ============================================================
+2025-09-25 10:12:44,149 - INFO - Proje dizinleri oluþturuluyor...
+2025-09-25 10:12:44,156 - INFO - [OK]  data/raw/
+2025-09-25 10:12:44,156 - INFO - [OK]  data/processed/
+2025-09-25 10:12:44,157 - INFO - [OK]  models/
+2025-09-25 10:12:44,157 - INFO - [OK]  models/checkpoints/
+2025-09-25 10:12:44,158 - INFO - [OK]  results/
+2025-09-25 10:12:44,158 - INFO - [OK]  results/figures/
+2025-09-25 10:12:44,158 - INFO - [OK]  results/figures/gradcam/
+2025-09-25 10:12:44,159 - INFO - [OK]  results/figures/gradcam/correct/
+2025-09-25 10:12:44,159 - INFO - [OK]  results/figures/gradcam/incorrect/
+2025-09-25 10:12:44,160 - INFO - [OK]  results/reports/
+2025-09-25 10:12:44,160 - INFO - [OK]  results/predictions/
+2025-09-25 10:12:44,160 - INFO - [OK]  logs/
+2025-09-25 10:12:44,160 - INFO - Toplam 12 dizin oluþturuldu/kontrol edildi.
+2025-09-25 10:12:44,160 - INFO - 1. Veri yükleme ve ön iþleme aþamasý...
+2025-09-25 10:12:44,160 - INFO - Fashion-MNIST veri seti yükleniyor...
+2025-09-25 10:12:44,409 - INFO - Eðitim verisi þekli: (60000, 28, 28)
+2025-09-25 10:12:44,409 - INFO - Eðitim etiketleri þekli: (60000,)
+2025-09-25 10:12:44,409 - INFO - Test verisi þekli: (10000, 28, 28)
+2025-09-25 10:12:44,409 - INFO - Test etiketleri þekli: (10000,)
+2025-09-25 10:12:44,409 - INFO - Veri tipi: uint8, Etiket tipi: uint8
+2025-09-25 10:12:44,430 - INFO - Piksel deðer aralýðý: [0, 255]
+2025-09-25 10:12:44,431 - INFO - Veri seti yüklendi: Train shape: (60000, 28, 28), Test shape: (10000, 28, 28)
+2025-09-25 10:12:44,431 - INFO - Veri ön iþleme baþlatýlýyor...
+2025-09-25 10:12:44,520 - INFO - Veri tipi float32'ye çevrildi. Shape: (60000, 28, 28)
+2025-09-25 10:12:44,520 - INFO - Boyut geniþletildi. Yeni shape: (60000, 28, 28, 1)
+2025-09-25 10:12:44,645 - INFO - Min-Max normalizasyonu uygulandý (0-1 aralýðý)
+2025-09-25 10:12:44,651 - INFO - One-hot encoding uygulandý. Sýnýf sayýsý: 10
+2025-09-25 10:12:44,652 - INFO - Etiket shape: (60000, 10)
+2025-09-25 10:12:44,652 - INFO - Ýþlenmiþ veri istatistikleri:
+2025-09-25 10:12:44,715 - INFO -   Train - Min: 0.0000, Max: 1.0000, Mean: 0.2860
+2025-09-25 10:12:44,741 - INFO -   Test  - Min: 0.0000, Max: 1.0000, Mean: 0.2868
+2025-09-25 10:12:44,741 - INFO - Data augmentation pipeline oluþturuluyor...
+2025-09-25 10:12:44,756 - ERROR - Proje çalýþtýrýlýrken hata oluþtu: 'NumpyArrayIterator' object has no attribute 'samples'
+2025-09-25 10:12:44,756 - ERROR - Detaylý hata bilgisi için log dosyasýný kontrol edin.
+2025-09-25 10:14:27,535 - INFO - Keras Tuner baþarýyla import edildi
+2025-09-25 10:14:27,550 - INFO - ============================================================
+2025-09-25 10:14:27,550 - INFO - Fashion-MNIST Derin Öðrenme Projesi Baþlatýlýyor...
+2025-09-25 10:14:27,550 - INFO - ============================================================
+2025-09-25 10:14:27,550 - INFO - Proje dizinleri oluþturuluyor...
+2025-09-25 10:14:27,550 - INFO - [OK]  data/raw/
+2025-09-25 10:14:27,550 - INFO - [OK]  data/processed/
+2025-09-25 10:14:27,550 - INFO - [OK]  models/
+2025-09-25 10:14:27,550 - INFO - [OK]  models/checkpoints/
+2025-09-25 10:14:27,550 - INFO - [OK]  results/
+2025-09-25 10:14:27,550 - INFO - [OK]  results/figures/
+2025-09-25 10:14:27,550 - INFO - [OK]  results/figures/gradcam/
+2025-09-25 10:14:27,550 - INFO - [OK]  results/figures/gradcam/correct/
+2025-09-25 10:14:27,550 - INFO - [OK]  results/figures/gradcam/incorrect/
+2025-09-25 10:14:27,550 - INFO - [OK]  results/reports/
+2025-09-25 10:14:27,550 - INFO - [OK]  results/predictions/
+2025-09-25 10:14:27,550 - INFO - [OK]  logs/
+2025-09-25 10:14:27,550 - INFO - Toplam 12 dizin oluþturuldu/kontrol edildi.
+2025-09-25 10:14:27,550 - INFO - 1. Veri yükleme ve ön iþleme aþamasý...
+2025-09-25 10:14:27,550 - INFO - Fashion-MNIST veri seti yükleniyor...
+2025-09-25 10:14:27,848 - INFO - Eðitim verisi þekli: (60000, 28, 28)
+2025-09-25 10:14:27,849 - INFO - Eðitim etiketleri þekli: (60000,)
+2025-09-25 10:14:27,849 - INFO - Test verisi þekli: (10000, 28, 28)
+2025-09-25 10:14:27,849 - INFO - Test etiketleri þekli: (10000,)
+2025-09-25 10:14:27,849 - INFO - Veri tipi: uint8, Etiket tipi: uint8
+2025-09-25 10:14:27,858 - INFO - Piksel deðer aralýðý: [0, 255]
+2025-09-25 10:14:27,858 - INFO - Veri seti yüklendi: Train shape: (60000, 28, 28), Test shape: (10000, 28, 28)
+2025-09-25 10:14:27,858 - INFO - Veri ön iþleme baþlatýlýyor...
+2025-09-25 10:14:27,965 - INFO - Veri tipi float32'ye çevrildi. Shape: (60000, 28, 28)
+2025-09-25 10:14:27,965 - INFO - Boyut geniþletildi. Yeni shape: (60000, 28, 28, 1)
+2025-09-25 10:14:28,137 - INFO - Min-Max normalizasyonu uygulandý (0-1 aralýðý)
+2025-09-25 10:14:28,147 - INFO - One-hot encoding uygulandý. Sýnýf sayýsý: 10
+2025-09-25 10:14:28,148 - INFO - Etiket shape: (60000, 10)
+2025-09-25 10:14:28,149 - INFO - Ýþlenmiþ veri istatistikleri:
+2025-09-25 10:14:28,277 - INFO -   Train - Min: 0.0000, Max: 1.0000, Mean: 0.2860
+2025-09-25 10:14:28,294 - INFO -   Test  - Min: 0.0000, Max: 1.0000, Mean: 0.2868
+2025-09-25 10:14:28,294 - INFO - Data augmentation pipeline oluþturuluyor...
+2025-09-25 10:14:28,311 - ERROR - Proje çalýþtýrýlýrken hata oluþtu: 'NumpyArrayIterator' object has no attribute 'samples'
+2025-09-25 10:14:28,311 - ERROR - Detaylý hata bilgisi için log dosyasýný kontrol edin.
+2025-09-25 10:16:35,920 - INFO - Keras Tuner baþarýyla import edildi
+2025-09-25 10:16:35,928 - INFO - ============================================================
+2025-09-25 10:16:35,928 - INFO - Fashion-MNIST Derin Öðrenme Projesi Baþlatýlýyor...
+2025-09-25 10:16:35,928 - INFO - ============================================================
+2025-09-25 10:16:35,928 - INFO - Proje dizinleri oluþturuluyor...
+2025-09-25 10:16:35,928 - INFO - [OK]  data/raw/
+2025-09-25 10:16:35,931 - INFO - [OK]  data/processed/
+2025-09-25 10:16:35,931 - INFO - [OK]  models/
+2025-09-25 10:16:35,932 - INFO - [OK]  models/checkpoints/
+2025-09-25 10:16:35,932 - INFO - [OK]  results/
+2025-09-25 10:16:35,933 - INFO - [OK]  results/figures/
+2025-09-25 10:16:35,933 - INFO - [OK]  results/figures/gradcam/
+2025-09-25 10:16:35,934 - INFO - [OK]  results/figures/gradcam/correct/
+2025-09-25 10:16:35,936 - INFO - [OK]  results/figures/gradcam/incorrect/
+2025-09-25 10:16:35,936 - INFO - [OK]  results/reports/
+2025-09-25 10:16:35,936 - INFO - [OK]  results/predictions/
+2025-09-25 10:16:35,938 - INFO - [OK]  logs/
+2025-09-25 10:16:35,939 - INFO - Toplam 12 dizin oluþturuldu/kontrol edildi.
+2025-09-25 10:16:35,939 - INFO - 1. Veri yükleme ve ön iþleme aþamasý...
+2025-09-25 10:16:35,939 - INFO - Fashion-MNIST veri seti yükleniyor...
+2025-09-25 10:16:36,201 - INFO - Eðitim verisi þekli: (60000, 28, 28)
+2025-09-25 10:16:36,201 - INFO - Eðitim etiketleri þekli: (60000,)
+2025-09-25 10:16:36,201 - INFO - Test verisi þekli: (10000, 28, 28)
+2025-09-25 10:16:36,201 - INFO - Test etiketleri þekli: (10000,)
+2025-09-25 10:16:36,201 - INFO - Veri tipi: uint8, Etiket tipi: uint8
+2025-09-25 10:16:36,210 - INFO - Piksel deðer aralýðý: [0, 255]
+2025-09-25 10:16:36,210 - INFO - Veri seti yüklendi: Train shape: (60000, 28, 28), Test shape: (10000, 28, 28)
+2025-09-25 10:16:36,210 - INFO - Veri ön iþleme baþlatýlýyor...
+2025-09-25 10:16:36,269 - INFO - Veri tipi float32'ye çevrildi. Shape: (60000, 28, 28)
+2025-09-25 10:16:36,269 - INFO - Boyut geniþletildi. Yeni shape: (60000, 28, 28, 1)
+2025-09-25 10:16:36,352 - INFO - Min-Max normalizasyonu uygulandý (0-1 aralýðý)
+2025-09-25 10:16:36,352 - INFO - One-hot encoding uygulandý. Sýnýf sayýsý: 10
+2025-09-25 10:16:36,352 - INFO - Etiket shape: (60000, 10)
+2025-09-25 10:16:36,352 - INFO - Ýþlenmiþ veri istatistikleri:
+2025-09-25 10:16:36,401 - INFO -   Train - Min: 0.0000, Max: 1.0000, Mean: 0.2860
+2025-09-25 10:16:36,420 - INFO -   Test  - Min: 0.0000, Max: 1.0000, Mean: 0.2868
+2025-09-25 10:16:36,420 - INFO - Data augmentation pipeline oluþturuluyor...
+2025-09-25 10:16:36,428 - ERROR - Proje çalýþtýrýlýrken hata oluþtu: 'NumpyArrayIterator' object has no attribute 'samples'
+2025-09-25 10:16:36,428 - ERROR - Detaylý hata bilgisi için log dosyasýný kontrol edin.
+2025-09-25 10:21:48,339 - INFO - Keras Tuner baþarýyla import edildi
+2025-09-25 10:21:48,347 - INFO - ============================================================
+2025-09-25 10:21:48,347 - INFO - Fashion-MNIST Derin Öðrenme Projesi Baþlatýlýyor...
+2025-09-25 10:21:48,347 - INFO - ============================================================
+2025-09-25 10:21:48,347 - INFO - Proje dizinleri oluþturuluyor...
+2025-09-25 10:21:48,350 - INFO - [OK]  data/raw/
+2025-09-25 10:21:48,350 - INFO - [OK]  data/processed/
+2025-09-25 10:21:48,350 - INFO - [OK]  models/
+2025-09-25 10:21:48,350 - INFO - [OK]  models/checkpoints/
+2025-09-25 10:21:48,351 - INFO - [OK]  results/
+2025-09-25 10:21:48,351 - INFO - [OK]  results/figures/
+2025-09-25 10:21:48,353 - INFO - [OK]  results/figures/gradcam/
+2025-09-25 10:21:48,353 - INFO - [OK]  results/figures/gradcam/correct/
+2025-09-25 10:21:48,354 - INFO - [OK]  results/figures/gradcam/incorrect/
+2025-09-25 10:21:48,354 - INFO - [OK]  results/reports/
+2025-09-25 10:21:48,354 - INFO - [OK]  results/predictions/
+2025-09-25 10:21:48,355 - INFO - [OK]  logs/
+2025-09-25 10:21:48,355 - INFO - Toplam 12 dizin oluþturuldu/kontrol edildi.
+2025-09-25 10:21:48,356 - INFO - 1. Veri yükleme ve ön iþleme aþamasý...
+2025-09-25 10:21:48,356 - INFO - Fashion-MNIST veri seti yükleniyor...
+2025-09-25 10:21:48,615 - INFO - Eðitim verisi þekli: (60000, 28, 28)
+2025-09-25 10:21:48,615 - INFO - Eðitim etiketleri þekli: (60000,)
+2025-09-25 10:21:48,615 - INFO - Test verisi þekli: (10000, 28, 28)
+2025-09-25 10:21:48,615 - INFO - Test etiketleri þekli: (10000,)
+2025-09-25 10:21:48,615 - INFO - Veri tipi: uint8, Etiket tipi: uint8
+2025-09-25 10:21:48,629 - INFO - Piksel deðer aralýðý: [0, 255]
+2025-09-25 10:21:48,630 - INFO - Veri seti yüklendi: Train shape: (60000, 28, 28), Test shape: (10000, 28, 28)
+2025-09-25 10:21:48,630 - INFO - Veri ön iþleme baþlatýlýyor...
+2025-09-25 10:21:48,713 - INFO - Veri tipi float32'ye çevrildi. Shape: (60000, 28, 28)
+2025-09-25 10:21:48,729 - INFO - Boyut geniþletildi. Yeni shape: (60000, 28, 28, 1)
+2025-09-25 10:21:48,838 - INFO - Min-Max normalizasyonu uygulandý (0-1 aralýðý)
+2025-09-25 10:21:48,840 - INFO - One-hot encoding uygulandý. Sýnýf sayýsý: 10
+2025-09-25 10:21:48,841 - INFO - Etiket shape: (60000, 10)
+2025-09-25 10:21:48,841 - INFO - Ýþlenmiþ veri istatistikleri:
+2025-09-25 10:21:48,930 - INFO -   Train - Min: 0.0000, Max: 1.0000, Mean: 0.2860
+2025-09-25 10:21:48,950 - INFO -   Test  - Min: 0.0000, Max: 1.0000, Mean: 0.2868
+2025-09-25 10:21:48,950 - INFO - Data augmentation pipeline oluþturuluyor...
+2025-09-25 10:21:48,952 - ERROR - Proje çalýþtýrýlýrken hata oluþtu: 'NumpyArrayIterator' object has no attribute 'samples'
+2025-09-25 10:21:48,952 - ERROR - Detaylý hata bilgisi için log dosyasýný kontrol edin.
+2025-09-25 10:23:29,564 - INFO - Keras Tuner baþarýyla import edildi
+2025-09-25 10:23:29,579 - INFO - ============================================================
+2025-09-25 10:23:29,580 - INFO - Fashion-MNIST Derin Öðrenme Projesi Baþlatýlýyor...
+2025-09-25 10:23:29,580 - INFO - ============================================================
+2025-09-25 10:23:29,581 - INFO - Proje dizinleri oluþturuluyor...
+2025-09-25 10:23:29,581 - INFO - [OK]  data/raw/
+2025-09-25 10:23:29,582 - INFO - [OK]  data/processed/
+2025-09-25 10:23:29,582 - INFO - [OK]  models/
+2025-09-25 10:23:29,583 - INFO - [OK]  models/checkpoints/
+2025-09-25 10:23:29,583 - INFO - [OK]  results/
+2025-09-25 10:23:29,583 - INFO - [OK]  results/figures/
+2025-09-25 10:23:29,585 - INFO - [OK]  results/figures/gradcam/
+2025-09-25 10:23:29,585 - INFO - [OK]  results/figures/gradcam/correct/
+2025-09-25 10:23:29,585 - INFO - [OK]  results/figures/gradcam/incorrect/
+2025-09-25 10:23:29,585 - INFO - [OK]  results/reports/
+2025-09-25 10:23:29,586 - INFO - [OK]  results/predictions/
+2025-09-25 10:23:29,586 - INFO - [OK]  logs/
+2025-09-25 10:23:29,586 - INFO - Toplam 12 dizin oluþturuldu/kontrol edildi.
+2025-09-25 10:23:29,586 - INFO - 1. Veri yükleme ve ön iþleme aþamasý...
+2025-09-25 10:23:29,586 - INFO - Fashion-MNIST veri seti yükleniyor...
+2025-09-25 10:23:29,834 - INFO - Eðitim verisi þekli: (60000, 28, 28)
+2025-09-25 10:23:29,834 - INFO - Eðitim etiketleri þekli: (60000,)
+2025-09-25 10:23:29,834 - INFO - Test verisi þekli: (10000, 28, 28)
+2025-09-25 10:23:29,835 - INFO - Test etiketleri þekli: (10000,)
+2025-09-25 10:23:29,835 - INFO - Veri tipi: uint8, Etiket tipi: uint8
+2025-09-25 10:23:29,843 - INFO - Piksel deðer aralýðý: [0, 255]
+2025-09-25 10:23:29,844 - INFO - Veri seti yüklendi: Train shape: (60000, 28, 28), Test shape: (10000, 28, 28)
+2025-09-25 10:23:29,844 - INFO - Veri ön iþleme baþlatýlýyor...
+2025-09-25 10:23:29,905 - INFO - Veri tipi float32'ye çevrildi. Shape: (60000, 28, 28)
+2025-09-25 10:23:29,905 - INFO - Boyut geniþletildi. Yeni shape: (60000, 28, 28, 1)
+2025-09-25 10:23:30,003 - INFO - Min-Max normalizasyonu uygulandý (0-1 aralýðý)
+2025-09-25 10:23:30,006 - INFO - One-hot encoding uygulandý. Sýnýf sayýsý: 10
+2025-09-25 10:23:30,006 - INFO - Etiket shape: (60000, 10)
+2025-09-25 10:23:30,006 - INFO - Ýþlenmiþ veri istatistikleri:
+2025-09-25 10:23:30,052 - INFO -   Train - Min: 0.0000, Max: 1.0000, Mean: 0.2860
+2025-09-25 10:23:30,069 - INFO -   Test  - Min: 0.0000, Max: 1.0000, Mean: 0.2868
+2025-09-25 10:23:30,069 - INFO - Data augmentation pipeline oluþturuluyor...
+2025-09-25 10:23:30,077 - ERROR - Proje çalýþtýrýlýrken hata oluþtu: 'NumpyArrayIterator' object has no attribute 'samples'
+2025-09-25 10:23:30,077 - ERROR - Detaylý hata bilgisi için log dosyasýný kontrol edin.
+2025-09-25 10:42:04,511 - INFO - Keras Tuner baþarýyla import edildi
+2025-09-25 10:42:04,528 - INFO - ============================================================
+2025-09-25 10:42:04,529 - INFO - Fashion-MNIST Derin Öðrenme Projesi Baþlatýlýyor...
+2025-09-25 10:42:04,529 - INFO - ============================================================
+2025-09-25 10:42:04,530 - INFO - Proje dizinleri oluþturuluyor...
+2025-09-25 10:42:04,530 - INFO - [OK]  data/raw/
+2025-09-25 10:42:04,532 - INFO - [OK]  data/processed/
+2025-09-25 10:42:04,532 - INFO - [OK]  models/
+2025-09-25 10:42:04,533 - INFO - [OK]  models/checkpoints/
+2025-09-25 10:42:04,533 - INFO - [OK]  results/
+2025-09-25 10:42:04,534 - INFO - [OK]  results/figures/
+2025-09-25 10:42:04,535 - INFO - [OK]  results/figures/gradcam/
+2025-09-25 10:42:04,536 - INFO - [OK]  results/figures/gradcam/correct/
+2025-09-25 10:42:04,537 - INFO - [OK]  results/figures/gradcam/incorrect/
+2025-09-25 10:42:04,539 - INFO - [OK]  results/reports/
+2025-09-25 10:42:04,540 - INFO - [OK]  results/predictions/
+2025-09-25 10:42:04,540 - INFO - [OK]  logs/
+2025-09-25 10:42:04,541 - INFO - Toplam 12 dizin oluþturuldu/kontrol edildi.
+2025-09-25 10:42:04,541 - INFO - 1. Veri yükleme ve ön iþleme aþamasý...
+2025-09-25 10:42:04,542 - INFO - Fashion-MNIST veri seti yükleniyor...
+2025-09-25 10:42:04,899 - INFO - Eðitim verisi þekli: (60000, 28, 28)
+2025-09-25 10:42:04,899 - INFO - Eðitim etiketleri þekli: (60000,)
+2025-09-25 10:42:04,899 - INFO - Test verisi þekli: (10000, 28, 28)
+2025-09-25 10:42:04,900 - INFO - Test etiketleri þekli: (10000,)
+2025-09-25 10:42:04,900 - INFO - Veri tipi: uint8, Etiket tipi: uint8
+2025-09-25 10:42:04,908 - INFO - Piksel deðer aralýðý: [0, 255]
+2025-09-25 10:42:04,909 - INFO - Veri seti yüklendi: Train shape: (60000, 28, 28), Test shape: (10000, 28, 28)
+2025-09-25 10:42:04,909 - INFO - Veri ön iþleme baþlatýlýyor...
+2025-09-25 10:42:05,000 - INFO - Veri tipi float32'ye çevrildi. Shape: (60000, 28, 28)
+2025-09-25 10:42:05,000 - INFO - Boyut geniþletildi. Yeni shape: (60000, 28, 28, 1)
+2025-09-25 10:42:05,143 - INFO - Min-Max normalizasyonu uygulandý (0-1 aralýðý)
+2025-09-25 10:42:05,152 - INFO - One-hot encoding uygulandý. Sýnýf sayýsý: 10
+2025-09-25 10:42:05,152 - INFO - Etiket shape: (60000, 10)
+2025-09-25 10:42:05,152 - INFO - Ýþlenmiþ veri istatistikleri:
+2025-09-25 10:42:05,248 - INFO -   Train - Min: 0.0000, Max: 1.0000, Mean: 0.2860
+2025-09-25 10:42:05,260 - INFO -   Test  - Min: 0.0000, Max: 1.0000, Mean: 0.2868
+2025-09-25 10:42:05,260 - INFO - Data augmentation pipeline oluþturuluyor...
+2025-09-25 10:42:05,279 - ERROR - Proje çalýþtýrýlýrken hata oluþtu: 'NumpyArrayIterator' object has no attribute 'samples'
+2025-09-25 10:42:05,280 - ERROR - Detaylý hata bilgisi için log dosyasýný kontrol edin.
+2025-09-25 10:49:23,101 - ERROR - Import hatasý: DLL load failed while importing _pywrap_tensorflow_lite_metrics_wrapper: Belirtilen yordam bulunamadý.
+2025-09-25 10:49:23,102 - ERROR - Lütfen gerekli modüllerin doðru konumda olduðundan emin olun.
+2025-09-25 23:44:53,434 - INFO - Keras Tuner baþarýyla import edildi
+2025-09-25 23:44:53,525 - INFO - ============================================================
+2025-09-25 23:44:53,525 - INFO - Fashion-MNIST Derin Öðrenme Projesi Baþlatýlýyor...
+2025-09-25 23:44:53,525 - INFO - ============================================================
+2025-09-25 23:44:53,525 - INFO - Proje dizinleri oluþturuluyor...
+2025-09-25 23:44:53,527 - INFO - [OK]  data/raw/
+2025-09-25 23:44:53,529 - INFO - [OK]  data/processed/
+2025-09-25 23:44:53,529 - INFO - [OK]  models/
+2025-09-25 23:44:53,529 - INFO - [OK]  models/checkpoints/
+2025-09-25 23:44:53,535 - INFO - [OK]  results/
+2025-09-25 23:44:53,537 - INFO - [OK]  results/figures/
+2025-09-25 23:44:53,537 - INFO - [OK]  results/figures/gradcam/
+2025-09-25 23:44:53,538 - INFO - [OK]  results/figures/gradcam/correct/
+2025-09-25 23:44:53,541 - INFO - [OK]  results/figures/gradcam/incorrect/
+2025-09-25 23:44:53,542 - INFO - [OK]  results/reports/
+2025-09-25 23:44:53,542 - INFO - [OK]  results/predictions/
+2025-09-25 23:44:53,544 - INFO - [OK]  logs/
+2025-09-25 23:44:53,545 - INFO - Toplam 12 dizin oluþturuldu/kontrol edildi.
+2025-09-25 23:44:53,545 - INFO - 1. Veri yükleme ve ön iþleme aþamasý...
+2025-09-25 23:44:53,545 - INFO - Fashion-MNIST veri seti yükleniyor...
+2025-09-25 23:44:54,166 - INFO - Eðitim verisi þekli: (60000, 28, 28)
+2025-09-25 23:44:54,166 - INFO - Eðitim etiketleri þekli: (60000,)
+2025-09-25 23:44:54,166 - INFO - Test verisi þekli: (10000, 28, 28)
+2025-09-25 23:44:54,166 - INFO - Test etiketleri þekli: (10000,)
+2025-09-25 23:44:54,171 - INFO - Veri tipi: uint8, Etiket tipi: uint8
+2025-09-25 23:44:54,181 - INFO - Piksel deðer aralýðý: [0, 255]
+2025-09-25 23:44:54,186 - INFO - Veri seti yüklendi: Train shape: (60000, 28, 28), Test shape: (10000, 28, 28)
+2025-09-25 23:44:54,186 - INFO - Veri ön iþleme baþlatýlýyor...
+2025-09-25 23:44:54,398 - INFO - Veri tipi float32'ye çevrildi. Shape: (60000, 28, 28)
+2025-09-25 23:44:54,398 - INFO - Boyut geniþletildi. Yeni shape: (60000, 28, 28, 1)
+2025-09-25 23:44:54,640 - INFO - Min-Max normalizasyonu uygulandý (0-1 aralýðý)
+2025-09-25 23:44:54,651 - INFO - One-hot encoding uygulandý. Sýnýf sayýsý: 10
+2025-09-25 23:44:54,653 - INFO - Etiket shape: (60000, 10)
+2025-09-25 23:44:54,653 - INFO - Ýþlenmiþ veri istatistikleri:
+2025-09-25 23:44:54,825 - INFO -   Train - Min: 0.0000, Max: 1.0000, Mean: 0.2860
+2025-09-25 23:44:54,856 - INFO -   Test  - Min: 0.0000, Max: 1.0000, Mean: 0.2868
+2025-09-25 23:44:54,858 - INFO - Data augmentation pipeline oluþturuluyor...
+2025-09-25 23:44:54,906 - ERROR - Proje çalýþtýrýlýrken hata oluþtu: 'NumpyArrayIterator' object has no attribute 'samples'
+2025-09-25 23:44:54,908 - ERROR - Detaylý hata bilgisi için log dosyasýný kontrol edin.
+2025-09-25 23:45:08,167 - INFO - Keras Tuner baþarýyla import edildi
+2025-09-25 23:45:08,171 - INFO - ============================================================
+2025-09-25 23:45:08,171 - INFO - Fashion-MNIST Derin Öðrenme Projesi Baþlatýlýyor...
+2025-09-25 23:45:08,171 - INFO - ============================================================
+2025-09-25 23:45:08,175 - INFO - Proje dizinleri oluþturuluyor...
+2025-09-25 23:45:08,175 - INFO - [OK]  data/raw/
+2025-09-25 23:45:08,177 - INFO - [OK]  data/processed/
+2025-09-25 23:45:08,177 - INFO - [OK]  models/
+2025-09-25 23:45:08,179 - INFO - [OK]  models/checkpoints/
+2025-09-25 23:45:08,179 - INFO - [OK]  results/
+2025-09-25 23:45:08,181 - INFO - [OK]  results/figures/
+2025-09-25 23:45:08,181 - INFO - [OK]  results/figures/gradcam/
+2025-09-25 23:45:08,181 - INFO - [OK]  results/figures/gradcam/correct/
+2025-09-25 23:45:08,183 - INFO - [OK]  results/figures/gradcam/incorrect/
+2025-09-25 23:45:08,184 - INFO - [OK]  results/reports/
+2025-09-25 23:45:08,184 - INFO - [OK]  results/predictions/
+2025-09-25 23:45:08,186 - INFO - [OK]  logs/
+2025-09-25 23:45:08,186 - INFO - Toplam 12 dizin oluþturuldu/kontrol edildi.
+2025-09-25 23:45:08,186 - INFO - 1. Veri yükleme ve ön iþleme aþamasý...
+2025-09-25 23:45:08,186 - INFO - Fashion-MNIST veri seti yükleniyor...
+2025-09-25 23:45:08,731 - INFO - Eðitim verisi þekli: (60000, 28, 28)
+2025-09-25 23:45:08,731 - INFO - Eðitim etiketleri þekli: (60000,)
+2025-09-25 23:45:08,734 - INFO - Test verisi þekli: (10000, 28, 28)
+2025-09-25 23:45:08,734 - INFO - Test etiketleri þekli: (10000,)
+2025-09-25 23:45:08,734 - INFO - Veri tipi: uint8, Etiket tipi: uint8
+2025-09-25 23:45:08,748 - INFO - Piksel deðer aralýðý: [0, 255]
+2025-09-25 23:45:08,748 - INFO - Veri seti yüklendi: Train shape: (60000, 28, 28), Test shape: (10000, 28, 28)
+2025-09-25 23:45:08,751 - INFO - Veri ön iþleme baþlatýlýyor...
+2025-09-25 23:45:08,871 - INFO - Veri tipi float32'ye çevrildi. Shape: (60000, 28, 28)
+2025-09-25 23:45:08,871 - INFO - Boyut geniþletildi. Yeni shape: (60000, 28, 28, 1)
+2025-09-25 23:45:09,011 - INFO - Min-Max normalizasyonu uygulandý (0-1 aralýðý)
+2025-09-25 23:45:09,021 - INFO - One-hot encoding uygulandý. Sýnýf sayýsý: 10
+2025-09-25 23:45:09,021 - INFO - Etiket shape: (60000, 10)
+2025-09-25 23:45:09,024 - INFO - Ýþlenmiþ veri istatistikleri:
+2025-09-25 23:45:09,140 - INFO -   Train - Min: 0.0000, Max: 1.0000, Mean: 0.2860
+2025-09-25 23:45:09,153 - INFO -   Test  - Min: 0.0000, Max: 1.0000, Mean: 0.2868
+2025-09-25 23:45:09,155 - INFO - Data augmentation pipeline oluþturuluyor...
+2025-09-25 23:45:09,171 - ERROR - Proje çalýþtýrýlýrken hata oluþtu: 'NumpyArrayIterator' object has no attribute 'samples'
+2025-09-25 23:45:09,171 - ERROR - Detaylý hata bilgisi için log dosyasýný kontrol edin.
+2025-09-25 23:45:16,954 - INFO - Keras Tuner baþarýyla import edildi
+2025-09-25 23:45:16,962 - INFO - ============================================================
+2025-09-25 23:45:16,962 - INFO - Fashion-MNIST Derin Öðrenme Projesi Baþlatýlýyor...
+2025-09-25 23:45:16,962 - INFO - ============================================================
+2025-09-25 23:45:16,962 - INFO - Proje dizinleri oluþturuluyor...
+2025-09-25 23:45:16,962 - INFO - [OK]  data/raw/
+2025-09-25 23:45:16,962 - INFO - [OK]  data/processed/
+2025-09-25 23:45:16,971 - INFO - [OK]  models/
+2025-09-25 23:45:16,972 - INFO - [OK]  models/checkpoints/
+2025-09-25 23:45:16,973 - INFO - [OK]  results/
+2025-09-25 23:45:16,974 - INFO - [OK]  results/figures/
+2025-09-25 23:45:16,974 - INFO - [OK]  results/figures/gradcam/
+2025-09-25 23:45:16,974 - INFO - [OK]  results/figures/gradcam/correct/
+2025-09-25 23:45:16,974 - INFO - [OK]  results/figures/gradcam/incorrect/
+2025-09-25 23:45:16,979 - INFO - [OK]  results/reports/
+2025-09-25 23:45:16,979 - INFO - [OK]  results/predictions/
+2025-09-25 23:45:16,981 - INFO - [OK]  logs/
+2025-09-25 23:45:16,981 - INFO - Toplam 12 dizin oluþturuldu/kontrol edildi.
+2025-09-25 23:45:16,981 - INFO - 1. Veri yükleme ve ön iþleme aþamasý...
+2025-09-25 23:45:16,981 - INFO - Fashion-MNIST veri seti yükleniyor...
+2025-09-25 23:45:17,311 - INFO - Eðitim verisi þekli: (60000, 28, 28)
+2025-09-25 23:45:17,311 - INFO - Eðitim etiketleri þekli: (60000,)
+2025-09-25 23:45:17,311 - INFO - Test verisi þekli: (10000, 28, 28)
+2025-09-25 23:45:17,311 - INFO - Test etiketleri þekli: (10000,)
+2025-09-25 23:45:17,311 - INFO - Veri tipi: uint8, Etiket tipi: uint8
+2025-09-25 23:45:17,327 - INFO - Piksel deðer aralýðý: [0, 255]
+2025-09-25 23:45:17,327 - INFO - Veri seti yüklendi: Train shape: (60000, 28, 28), Test shape: (10000, 28, 28)
+2025-09-25 23:45:17,327 - INFO - Veri ön iþleme baþlatýlýyor...
+2025-09-25 23:45:17,445 - INFO - Veri tipi float32'ye çevrildi. Shape: (60000, 28, 28)
+2025-09-25 23:45:17,445 - INFO - Boyut geniþletildi. Yeni shape: (60000, 28, 28, 1)
+2025-09-25 23:45:17,593 - INFO - Min-Max normalizasyonu uygulandý (0-1 aralýðý)
+2025-09-25 23:45:17,599 - INFO - One-hot encoding uygulandý. Sýnýf sayýsý: 10
+2025-09-25 23:45:17,599 - INFO - Etiket shape: (60000, 10)
+2025-09-25 23:45:17,599 - INFO - Ýþlenmiþ veri istatistikleri:
+2025-09-25 23:45:17,693 - INFO -   Train - Min: 0.0000, Max: 1.0000, Mean: 0.2860
+2025-09-25 23:45:17,711 - INFO -   Test  - Min: 0.0000, Max: 1.0000, Mean: 0.2868
+2025-09-25 23:45:17,711 - INFO - Data augmentation pipeline oluþturuluyor...
+2025-09-25 23:45:17,726 - ERROR - Proje çalýþtýrýlýrken hata oluþtu: 'NumpyArrayIterator' object has no attribute 'samples'
+2025-09-25 23:45:17,726 - ERROR - Detaylý hata bilgisi için log dosyasýný kontrol edin.
+2025-09-26 11:30:22,091 - INFO - Keras Tuner baþarýyla import edildi
+2025-09-26 11:30:22,121 - INFO - ============================================================
+2025-09-26 11:30:22,121 - INFO - Fashion-MNIST Derin Öðrenme Projesi Baþlatýlýyor...
+2025-09-26 11:30:22,121 - INFO - ============================================================
+2025-09-26 11:30:22,126 - INFO - Proje dizinleri oluþturuluyor...
+2025-09-26 11:30:22,128 - INFO - [OK]  data/raw/
+2025-09-26 11:30:22,128 - INFO - [OK]  data/processed/
+2025-09-26 11:30:22,128 - INFO - [OK]  models/
+2025-09-26 11:30:22,133 - INFO - [OK]  models/checkpoints/
+2025-09-26 11:30:22,134 - INFO - [OK]  results/
+2025-09-26 11:30:22,134 - INFO - [OK]  results/figures/
+2025-09-26 11:30:22,134 - INFO - [OK]  results/figures/gradcam/
+2025-09-26 11:30:22,134 - INFO - [OK]  results/figures/gradcam/correct/
+2025-09-26 11:30:22,143 - INFO - [OK]  results/figures/gradcam/incorrect/
+2025-09-26 11:30:22,146 - INFO - [OK]  results/reports/
+2025-09-26 11:30:22,149 - INFO - [OK]  results/predictions/
+2025-09-26 11:30:22,149 - INFO - [OK]  logs/
+2025-09-26 11:30:22,153 - INFO - Toplam 12 dizin oluþturuldu/kontrol edildi.
+2025-09-26 11:30:22,153 - INFO - 1. Veri yükleme ve ön iþleme aþamasý...
+2025-09-26 11:30:22,153 - INFO - Fashion-MNIST veri seti yükleniyor...
+2025-09-26 11:30:22,700 - INFO - Eðitim verisi þekli: (60000, 28, 28)
+2025-09-26 11:30:22,702 - INFO - Eðitim etiketleri þekli: (60000,)
+2025-09-26 11:30:22,703 - INFO - Test verisi þekli: (10000, 28, 28)
+2025-09-26 11:30:22,703 - INFO - Test etiketleri þekli: (10000,)
+2025-09-26 11:30:22,703 - INFO - Veri tipi: uint8, Etiket tipi: uint8
+2025-09-26 11:30:22,715 - INFO - Piksel deðer aralýðý: [0, 255]
+2025-09-26 11:30:22,715 - INFO - Veri seti yüklendi: Train shape: (60000, 28, 28), Test shape: (10000, 28, 28)
+2025-09-26 11:30:22,715 - INFO - Veri ön iþleme baþlatýlýyor...
+2025-09-26 11:30:22,889 - INFO - Veri tipi float32'ye çevrildi. Shape: (60000, 28, 28)
+2025-09-26 11:30:22,893 - INFO - Boyut geniþletildi. Yeni shape: (60000, 28, 28, 1)
+2025-09-26 11:30:23,099 - INFO - Min-Max normalizasyonu uygulandý (0-1 aralýðý)
+2025-09-26 11:30:23,102 - INFO - One-hot encoding uygulandý. Sýnýf sayýsý: 10
+2025-09-26 11:30:23,102 - INFO - Etiket shape: (60000, 10)
+2025-09-26 11:30:23,110 - INFO - Ýþlenmiþ veri istatistikleri:
+2025-09-26 11:30:23,222 - INFO -   Train - Min: 0.0000, Max: 1.0000, Mean: 0.2860
+2025-09-26 11:30:23,226 - INFO -   Test  - Min: 0.0000, Max: 1.0000, Mean: 0.2868
+2025-09-26 11:30:23,226 - INFO - Data augmentation pipeline oluþturuluyor...
+2025-09-26 11:30:23,250 - ERROR - Proje çalýþtýrýlýrken hata oluþtu: cannot unpack non-iterable NoneType object
+2025-09-26 11:30:23,250 - ERROR - Detaylý hata bilgisi için log dosyasýný kontrol edin.
+2025-09-26 11:33:55,054 - INFO - Keras Tuner baþarýyla import edildi
+2025-09-26 11:33:55,062 - INFO - ============================================================
+2025-09-26 11:33:55,062 - INFO - Fashion-MNIST Derin Öðrenme Projesi Baþlatýlýyor...
+2025-09-26 11:33:55,062 - INFO - ============================================================
+2025-09-26 11:33:55,062 - INFO - Proje dizinleri oluþturuluyor...
+2025-09-26 11:33:55,065 - INFO - [OK]  data/raw/
+2025-09-26 11:33:55,065 - INFO - [OK]  data/processed/
+2025-09-26 11:33:55,065 - INFO - [OK]  models/
+2025-09-26 11:33:55,065 - INFO - [OK]  models/checkpoints/
+2025-09-26 11:33:55,065 - INFO - [OK]  results/
+2025-09-26 11:33:55,065 - INFO - [OK]  results/figures/
+2025-09-26 11:33:55,065 - INFO - [OK]  results/figures/gradcam/
+2025-09-26 11:33:55,070 - INFO - [OK]  results/figures/gradcam/correct/
+2025-09-26 11:33:55,071 - INFO - [OK]  results/figures/gradcam/incorrect/
+2025-09-26 11:33:55,072 - INFO - [OK]  results/reports/
+2025-09-26 11:33:55,072 - INFO - [OK]  results/predictions/
+2025-09-26 11:33:55,074 - INFO - [OK]  logs/
+2025-09-26 11:33:55,074 - INFO - Toplam 12 dizin oluþturuldu/kontrol edildi.
+2025-09-26 11:33:55,075 - INFO - 1. Veri yükleme ve ön iþleme aþamasý...
+2025-09-26 11:33:55,075 - INFO - Fashion-MNIST veri seti yükleniyor...
+2025-09-26 11:33:55,368 - INFO - Eðitim verisi þekli: (60000, 28, 28)
+2025-09-26 11:33:55,368 - INFO - Eðitim etiketleri þekli: (60000,)
+2025-09-26 11:33:55,368 - INFO - Test verisi þekli: (10000, 28, 28)
+2025-09-26 11:33:55,368 - INFO - Test etiketleri þekli: (10000,)
+2025-09-26 11:33:55,368 - INFO - Veri tipi: uint8, Etiket tipi: uint8
+2025-09-26 11:33:55,376 - INFO - Piksel deðer aralýðý: [0, 255]
+2025-09-26 11:33:55,376 - INFO - Veri seti yüklendi: Train shape: (60000, 28, 28), Test shape: (10000, 28, 28)
+2025-09-26 11:33:55,376 - INFO - Veri ön iþleme baþlatýlýyor...
+2025-09-26 11:33:55,492 - INFO - Veri tipi float32'ye çevrildi. Shape: (60000, 28, 28)
+2025-09-26 11:33:55,492 - INFO - Boyut geniþletildi. Yeni shape: (60000, 28, 28, 1)
+2025-09-26 11:33:55,632 - INFO - Min-Max normalizasyonu uygulandý (0-1 aralýðý)
+2025-09-26 11:33:55,643 - INFO - One-hot encoding uygulandý. Sýnýf sayýsý: 10
+2025-09-26 11:33:55,643 - INFO - Etiket shape: (60000, 10)
+2025-09-26 11:33:55,643 - INFO - Ýþlenmiþ veri istatistikleri:
+2025-09-26 11:33:55,747 - INFO -   Train - Min: 0.0000, Max: 1.0000, Mean: 0.2860
+2025-09-26 11:33:55,755 - INFO -   Test  - Min: 0.0000, Max: 1.0000, Mean: 0.2868
+2025-09-26 11:33:55,755 - INFO - Data augmentation pipeline oluþturuluyor...
+2025-09-26 11:33:55,755 - INFO - Data augmentation pipeline oluþturuluyor...
+2025-09-26 11:33:55,776 - WARNING - Data augmentation baþarýsýz, basit generator oluþturuluyor...
+2025-09-26 11:33:55,794 - INFO - Veri ön iþleme tamamlandý!
+2025-09-26 11:33:55,794 - INFO - 2. Model oluþturma ve eðitim aþamasý...
+2025-09-26 11:33:55,794 - INFO - Geliþmiþ CNN modeli oluþturuluyor...
+2025-09-26 11:33:56,209 - INFO - Geliþmiþ model oluþturuldu. Parametreler: 1,015,530
+2025-09-26 11:33:56,209 - INFO - Model mimarisi:
+2025-09-26 11:33:56,370 - INFO - CNN modeli oluþturuldu!
+2025-09-26 11:33:56,370 - INFO - Model eðitimi baþlatýlýyor. Epochs: 50
+2025-09-26 11:33:56,370 - INFO - Eðitim callback'leri oluþturuluyor...
+2025-09-26 11:33:56,370 - INFO - Callback'ler oluþturuldu. Monitor: val_accuracy
+2025-09-26 11:36:16,793 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-09-26 11:40:07,555 - INFO - Keras Tuner baþarýyla import edildi
+2025-09-26 11:40:07,566 - INFO - ============================================================
+2025-09-26 11:40:07,566 - INFO - Fashion-MNIST Derin Öðrenme Projesi Baþlatýlýyor...
+2025-09-26 11:40:07,566 - INFO - ============================================================
+2025-09-26 11:40:07,566 - INFO - Proje dizinleri oluþturuluyor...
+2025-09-26 11:40:07,567 - INFO - [OK]  data/raw/
+2025-09-26 11:40:07,568 - INFO - [OK]  data/processed/
+2025-09-26 11:40:07,569 - INFO - [OK]  models/
+2025-09-26 11:40:07,570 - INFO - [OK]  models/checkpoints/
+2025-09-26 11:40:07,570 - INFO - [OK]  results/
+2025-09-26 11:40:07,570 - INFO - [OK]  results/figures/
+2025-09-26 11:40:07,573 - INFO - [OK]  results/figures/gradcam/
+2025-09-26 11:40:07,574 - INFO - [OK]  results/figures/gradcam/correct/
+2025-09-26 11:40:07,576 - INFO - [OK]  results/figures/gradcam/incorrect/
+2025-09-26 11:40:07,576 - INFO - [OK]  results/reports/
+2025-09-26 11:40:07,579 - INFO - [OK]  results/predictions/
+2025-09-26 11:40:07,579 - INFO - [OK]  logs/
+2025-09-26 11:40:07,579 - INFO - Toplam 12 dizin oluþturuldu/kontrol edildi.
+2025-09-26 11:40:07,579 - INFO - 1. Veri yükleme ve ön iþleme aþamasý...
+2025-09-26 11:40:07,579 - INFO - Fashion-MNIST veri seti yükleniyor...
+2025-09-26 11:40:07,908 - INFO - Eðitim verisi þekli: (60000, 28, 28)
+2025-09-26 11:40:07,908 - INFO - Eðitim etiketleri þekli: (60000,)
+2025-09-26 11:40:07,908 - INFO - Test verisi þekli: (10000, 28, 28)
+2025-09-26 11:40:07,908 - INFO - Test etiketleri þekli: (10000,)
+2025-09-26 11:40:07,910 - INFO - Veri tipi: uint8, Etiket tipi: uint8
+2025-09-26 11:40:07,917 - INFO - Piksel deðer aralýðý: [0, 255]
+2025-09-26 11:40:07,918 - INFO - Veri seti yüklendi: Train shape: (60000, 28, 28), Test shape: (10000, 28, 28)
+2025-09-26 11:40:07,918 - INFO - Veri ön iþleme baþlatýlýyor...
+2025-09-26 11:40:08,023 - INFO - Veri tipi float32'ye çevrildi. Shape: (60000, 28, 28)
+2025-09-26 11:40:08,023 - INFO - Boyut geniþletildi. Yeni shape: (60000, 28, 28, 1)
+2025-09-26 11:40:08,134 - INFO - Min-Max normalizasyonu uygulandý (0-1 aralýðý)
+2025-09-26 11:40:08,140 - INFO - One-hot encoding uygulandý. Sýnýf sayýsý: 10
+2025-09-26 11:40:08,140 - INFO - Etiket shape: (60000, 10)
+2025-09-26 11:40:08,140 - INFO - Ýþlenmiþ veri istatistikleri:
+2025-09-26 11:40:08,229 - INFO -   Train - Min: 0.0000, Max: 1.0000, Mean: 0.2860
+2025-09-26 11:40:08,246 - INFO -   Test  - Min: 0.0000, Max: 1.0000, Mean: 0.2868
+2025-09-26 11:40:08,247 - INFO - Data augmentation pipeline oluþturuluyor...
+2025-09-26 11:40:08,247 - INFO - Data augmentation pipeline oluþturuluyor...
+2025-09-26 11:40:08,259 - WARNING - Data augmentation baþarýsýz, basit generator oluþturuluyor...
+2025-09-26 11:40:08,272 - INFO - Veri ön iþleme tamamlandý!
+2025-09-26 11:40:08,273 - INFO - 2. Model oluþturma ve eðitim aþamasý...
+2025-09-26 11:40:08,273 - INFO - Geliþmiþ CNN modeli oluþturuluyor...
+2025-09-26 11:40:08,704 - INFO - Geliþmiþ model oluþturuldu. Parametreler: 1,015,530
+2025-09-26 11:40:08,711 - INFO - Model mimarisi:
+2025-09-26 11:40:08,749 - INFO - CNN modeli oluþturuldu!
+2025-09-26 11:40:08,749 - INFO - Model eðitimi baþlatýlýyor. Epochs: 50
+2025-09-26 11:40:08,749 - INFO - Eðitim callback'leri oluþturuluyor...
+2025-09-26 11:40:08,752 - INFO - Callback'ler oluþturuldu. Monitor: val_accuracy
+2025-09-26 11:42:27,834 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
